@@ -1,0 +1,8 @@
+[package]
+name = "mwlz"
+git = "https://github.com/meow-land/mwlz"
+branch = "meowl"
+description = "L1-resident deterministic dictionary block compressor (mwLZ v2)"
+
+[versions]
+"0.2.0" = { rev = "219509e65ea47942a9e993ff20f79d8a1bc67367" }
